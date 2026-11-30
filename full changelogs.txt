@@ -69,3 +69,4 @@ Add "bvalve" gate valve and globe valve 10k, 20k (black steel)
 - Add command "cf" connect 2 pipes
 - Fix qq1, qq2, qq3
 - Update tool draw cable tray ("t4" draw cable tray (auto insert fitting), t4e tools edit fitting/assembly, "t4s" change size fitting/assembly, "t4m" move fitting/assembly, "t4p" auto insert support for cable tray.
+- Update library fitting HDPE
