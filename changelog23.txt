@@ -1,8 +1,22 @@
-- Add command "QQ4" for draw HDPE pipe auto insert fitting.
-- Add command "CDD" insert block HDPE.
-- Add command "rf" edit fitting (change size)
-- Add command "mf" edit fitting (move)
-- Add command "cf" connect 2 pipes
-- Fix qq1, qq2, qq3
-- Update tool draw cable tray ("t4" draw cable tray (auto insert fitting), t4e tools edit fitting/assembly, "t4s" change size fitting/assembly, "t4m" move fitting/assembly, "t4p" auto insert support for cable tray.
-- Update library fitting HDPE
+8. 29/12/2026
+
+- Updated pipe-drawing commands (QQ1, QQ2, QQ3, QQ4) and added XDATA to assign elevations to pipe runs.
+- Add Commands: 
+    CD3   = Transfer elevation to an existing pipe.
+    XD3   = View XDATA of an object.
+    TK3   = Generate a bill of materials (BOM) for pipes, elbows, tees, etc., and draw a table (with notes).
+    GAN3  = Assign XDATA to previously drawn pipes/fittings.
+- Revised command suite for single-line (1-net) piping:
+    ONG1   : Draw 2D single-line pipes + auto-insert fittings (press 'K' for special fittings).
+    ONGPK  : Select 2 pipes to auto-connect and insert fittings (or select 1 pipe to add a cap, drop, riser, or vertical pipe).
+    ONGBLK : Create fitting blocks for the current pipe size.
+    ONGXD  : Assign XDATA (size, label, group, material, elevation) to existing LINE entities.
+    ONGXEM : View/verify XDATA for LINE entities, fittings, or the entire drawing.
+    ONGSET : Open the settings dialog for the single-line piping system (ONG1NET).
+    TKONG  : Generate a bill of materials (BOM) for the single-line piping system.
+- Revised isometric drawing commands:
+    ISO     - Draw pipes (auto-detects direction, inserts elbows/tees, and generates text).
+    DIMISO  - Apply isometric-standard dimensions (auto-detects dimension orientation).
+    ISOSET  - Open the settings dialog.
+    ISOBLK  - Create elbow/tee blocks for the current pipe size.
+    TKISO   - Generate a bill of materials (BOM) for isometric drawings.
